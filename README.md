@@ -1,8 +1,13 @@
-# Review 安卓版 · 更新发布
+# Review · 更新发布
 
-Review 安卓版(手机 + 平板)的更新放在这里。App 里「我的 → 检查更新」从这个仓库取安装包。
+Review 的更新放在这里。电脑版、安卓版各用一个固定标签的发布页,每次发版把里面的文件换掉。
 
-最新的一版在发布页 `review-android` 里,永远只有两个文件:`review-android.json`(更新说明)和 `Review-android-<版本>.apk`(安装包)。
+## 电脑版(mac)—— 发布页 `review-desktop`
 
-- 第一次安装:下载安装包点开安装(要允许「安装未知应用」),然后在电脑的 Review 里打开「管理 › 手机接入」,扫码接入。
-- 之后每次:在 App 里直接更新,不用重新接入。
+- `latest-mac.yml`:更新说明;`Review-<版本>-arm64-mac.zip`:更新包;`Review-<版本>-arm64.dmg`:安装包(第一次安装、或者手动安装时用)。
+- 电脑上:头像菜单 →「检查更新…」,有新版会自己下载,点「重启并更新」。更新源先走镜像(gh-proxy / ghfast),都不通再直连 GitHub。
+
+## 安卓版(手机 + 平板)—— 发布页 `review-android`
+
+- `review-android.json`:更新说明;`Review-android-<版本>.apk`:安装包。
+- App 里:「我的 → 检查更新」。第一次安装:下载安装包点开安装(要允许「安装未知应用」),再在电脑的 Review 里打开「管理 › 手机接入」扫码接入。
